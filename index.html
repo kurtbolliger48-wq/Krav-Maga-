@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Krav Maga Steps</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <header class="top">
+      <div class="target" id="target">–</div>
+
+      <div class="stats">
+        <div>Treffer: <span id="hit">0</span></div>
+        <div>Fehler: <span id="miss">0</span></div>
+        <div>Status: <span id="run">stop</span></div>
+      </div>
+
+      <div class="controls">
+        <button id="btnStart" type="button">Start</button>
+        <button id="btnStop" type="button">Stop</button>
+        <button id="btnReset" type="button">Reset</button>
+
+        <label class="ctrl">
+          <span>Tempo (ms)</span>
+          <input type="range" id="speed" min="250" max="2500" step="50" value="1000">
+          <span id="speedVal">1000</span>
+        </label>
+
+        <label class="ctrl">
+          <input type="checkbox" id="chkShowTarget" checked>
+          <span>Ziel markieren</span>
+        </label>
+
+        <label class="ctrl">
+          <input type="checkbox" id="chkNoRepeat" checked>
+          <span>Keine Wiederholung</span>
+        </label>
+      </div>
+
+      <div class="msg" id="msg"></div>
+      <div class="hint">Layout: 5 1 8 / 3 Mitte 4 / 7 2 6</div>
+    </header>
+
+    <section class="arena" id="arena" aria-label="Schritt-Skizze"></section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
