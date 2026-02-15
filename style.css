@@ -1,0 +1,103 @@
+:root{
+  --cell: 92px;
+  --gap: 12px;
+  --radius: 18px;
+  --border: 2px;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  font-family: system-ui, Arial, sans-serif;
+  margin: 16px;
+  background: #ffffff;
+  color: #111;
+}
+
+.app{
+  max-width: 520px;
+}
+
+.top{
+  display: grid;
+  gap: 10px;
+}
+
+.target{
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stats{
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls{
+  display: grid;
+  gap: 10px;
+}
+
+.controls > button{
+  font-size: 16px;
+  padding: 12px;
+}
+
+.ctrl{
+  display: grid;
+  gap: 6px;
+}
+
+.ctrl input[type="range"]{
+  width: 100%;
+}
+
+.msg{
+  min-height: 22px;
+}
+
+.hint{
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.arena{
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, var(--cell));
+  grid-template-rows: repeat(3, var(--cell));
+  gap: var(--gap);
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.cell{
+  border: var(--border) solid #222;
+  border-radius: var(--radius);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  background: #fff;
+}
+
+.center{
+  border-style: dashed;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.targetMark{
+  box-shadow: 0 0 0 6px rgba(0,0,0,.12) inset;
+}
+
+.ok{
+  box-shadow: 0 0 0 6px rgba(0,128,0,.28) inset;
+}
+
+.bad{
+  box-shadow: 0 0 0 6px rgba(160,0,0,.30) inset;
+}
